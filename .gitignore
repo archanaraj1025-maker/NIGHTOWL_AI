@@ -1,0 +1,45 @@
+﻿.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+*.log
+
+# Challenge data - keep locally
+data/raw/
+data/processed/
+
+# Local backup files
+app_before_*.py
+
+# Keep only selected, shareable reports
+reports/*
+!reports/M6_CFO_Memo.docx
+!reports/M6_CFO_Memo.md
+!reports/M7_AI_Judgment.docx
+!reports/M7_AI_Judgment.md
+!reports/12_business_questions_answers.csv
+!reports/12_business_questions_queries.sql
+!reports/q*_answer.csv
+!reports/experiment_group_summary.csv
+!reports/experiment_statistical_tests.csv
+!reports/experiment_city_balance.csv
+!reports/experiment_interpretation.txt
+!reports/experiment_validation.txt
+!reports/unit_economics_validation.txt
+!reports/sql_analysis_validation.txt
+!reports/validation_report.txt
+!reports/data_inventory.txt
+!reports/data_quality_audit.txt
+!reports/data_cleaning_report.txt
+!reports/cleaning_blueprint.txt
+!reports/cleaning_reconciliation.csv
+!reports/final_transaction_reconciliation.csv
+

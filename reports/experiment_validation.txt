@@ -1,0 +1,15 @@
+NIGHTOWL AI - M4 EXPERIMENT VALIDATION
+=======================================================
+Assigned customers: 42000
+Free Delivery customers: 21098
+Control customers: 20902
+Night orders analyzed: 29343
+Customer-level rows: 42000
+Zero-order users included: YES
+Customer uniqueness check: PASSED
+Assignment population check: PASSED
+Night order reconciliation check: PASSED
+Statistical tests completed: YES
+Bootstrap confidence intervals generated: YES
+City balance test completed: YES
+M4 experiment analysis completed successfully.

@@ -1,0 +1,12 @@
+NIGHTOWL AI - M3 SQL ANALYSIS VALIDATION
+=======================================================
+All cleaned delivered orders: 316981
+Unique order IDs: 316981
+Since-launch orders: 173726
+Night orders since launch: 29343
+Day orders since launch: 144383
+Experiment assigned users: 42000
+SQL questions executed: 12
+Order uniqueness check: PASSED
+Night/day reconciliation check: PASSED
+All SQL query outputs generated successfully.

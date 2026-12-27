@@ -1,0 +1,231 @@
+
+===========================================================================
+FILE: orders.csv
+===========================================================================
+Rows: 340,249
+Columns: 15
+
+COLUMN DETAILS:
+order_id | dtype=str | missing=0
+customer_id | dtype=str | missing=0
+store_id | dtype=str | missing=0
+rider_id | dtype=str | missing=0
+city | dtype=str | missing=0
+created_at | dtype=str | missing=0
+source_system | dtype=str | missing=0
+status | dtype=str | missing=0
+gmv | dtype=float64 | missing=0
+discount | dtype=float64 | missing=0
+delivery_fee | dtype=float64 | missing=0
+promo_code | dtype=str | missing=280,899
+promised_minutes | dtype=int64 | missing=0
+delivered_minutes | dtype=float64 | missing=18,921
+is_test | dtype=bool | missing=0
+
+FIRST 5 RECORDS:
+order_id customer_id store_id rider_id       city           created_at source_system    status    gmv  discount  delivery_fee promo_code  promised_minutes  delivered_minutes  is_test
+O0070731     C035633   SGUR06  RGUR039   Gurugram 2026-08-24T13:17:47Z    legacy_pos DELIVERED 675.72       0.0          15.0        NaN                10               13.0    False
+O0281663     C000552   SMUM04  RMUM037     mumbai  2026-11-10 18:02:19           app DELIVERED 491.49       0.0          15.0        NaN                10                9.0    False
+O0129039     C001505   SBEN04  RBEN045  Bengaluru  2026-09-22 07:25:16           app DELIVERED 953.03       0.0          15.0        NaN                10               10.0    False
+O0012332     C028320   SBEN02  RBEN015 bengaluru   2026-08-04 12:01:43           app DELIVERED 881.92       0.0          15.0        NaN                10                9.0    False
+O0007271     C016718   SBEN04  RBEN038  Bengaluru  2026-08-09 14:55:58           app DELIVERED 668.43       0.0          15.0        NaN                10                7.0    False
+
+ORDERS - POSSIBLE IMPORTANT COLUMNS
+Relevant column: order_id
+Relevant column: customer_id
+Relevant column: store_id
+Relevant column: rider_id
+Relevant column: city
+Relevant column: source_system
+Relevant column: status
+Relevant column: gmv
+Relevant column: discount
+Relevant column: delivery_fee
+Relevant column: promo_code
+Relevant column: promised_minutes
+Relevant column: delivered_minutes
+Relevant column: is_test
+
+ORDER ID DUPLICATE ANALYSIS
+Repeated order_id values: 3,702
+Unique order_id values: 336,547
+First 10 rows with repeated order IDs:
+order_id customer_id store_id rider_id       city           created_at source_system    status     gmv  discount  delivery_fee promo_code  promised_minutes  delivered_minutes  is_test
+O0043043     C014653   SGUR04  RGUR013   Gurugram  2026-08-21 16:59:37           app DELIVERED  406.46       0.0          15.0        NaN                10                8.0    False
+O0209206     C038424   SMUM02  RMUM003     Mumbai  2026-10-16 15:17:33           app DELIVERED  665.42      75.0          15.0     SAVE15                10                8.0    False
+O0120949     C024853   SBEN06  RBEN045  Bengaluru 2026-09-17T03:54:06Z    legacy_pos DELIVERED  450.92       0.0          15.0        NaN                10                8.0    False
+O0284371     C006606   SBEN00  RBEN005  Bangalore  2026-11-15 21:15:47           app DELIVERED  639.95      75.0          15.0     SAVE15                10               10.0    False
+O0325616     C041698   SMUM02  RMUM020     Mumbai  2026-11-22 00:48:45           app DELIVERED  565.83       0.0          25.0        NaN                15               17.0    False
+O0232023     C039201   SMUM05  RMUM031     Mumbai  2026-10-24 09:05:40           app DELIVERED  459.09       0.0          15.0        NaN                10                9.0    False
+O0120907     C024769   SMUM06  RMUM039     Mumbai  2026-09-18 16:25:03           app DELIVERED  618.73       0.0          15.0        NaN                10               11.0    False
+O0319942     C037298   SBEN02  RBEN048  Bangalore  2026-11-16 14:46:40           app DELIVERED  631.07      75.0          15.0     SAVE15                10                8.0    False
+O0078739     C011976   SBEN03  RBEN003  Bengaluru  2026-09-04 12:30:07           app DELIVERED  203.02       0.0          15.0        NaN                10                8.0    False
+O0243485     C014853   SBEN06  RBEN022 bengaluru  2026-10-30T10:56:45Z    legacy_pos DELIVERED 1103.20       0.0          15.0        NaN                10                4.0    False
+
+IMPORTANT CATEGORY VALUES
+
+city:
+city
+Bengaluru     80300
+Mumbai        72839
+Gurugram      42640
+Hyderabad     42111
+Bombay        15687
+mumbai        15577
+bengaluru     11624
+Bangalore     11578
+BLR           11501
+Gurgaon        9228
+gurugram       9088
+hyderabad      9041
+Hyd            9035
+
+source_system:
+source_system
+app           238025
+legacy_pos    102224
+
+status:
+status
+DELIVERED    321328
+REFUNDED      10128
+CANCELLED      8793
+
+promo_code:
+promo_code
+NaN        280899
+SAVE15      53726
+NIGHT15      5624
+
+is_test:
+is_test
+False    339332
+True        917
+
+DATE/TIME COLUMN SAMPLES
+
+created_at:
+2026-08-24T13:17:47Z
+ 2026-11-10 18:02:19
+ 2026-09-22 07:25:16
+ 2026-08-04 12:01:43
+ 2026-08-09 14:55:58
+ 2026-09-22 22:56:50
+ 2026-08-16 10:54:20
+ 2026-09-11 17:21:18
+ 2026-10-16 00:02:27
+ 2026-09-29 10:51:53
+
+NUMERIC COLUMN RANGES
+                 gmv       discount   delivery_fee  promised_minutes  delivered_minutes
+count  340249.000000  340249.000000  340249.000000     340249.000000      321328.000000
+mean      538.103122      11.347060      14.239733         10.476048           9.436034
+std       311.455692      25.337552       4.622034          1.467524           3.446912
+min     -3166.670000       0.000000       0.000000         10.000000           4.000000
+25%       362.630000       0.000000      15.000000         10.000000           7.000000
+50%       501.250000       0.000000      15.000000         10.000000           9.000000
+75%       685.780000       0.000000      15.000000         10.000000          12.000000
+max      4088.400000      75.000000      25.000000         15.000000          27.000000
+
+===========================================================================
+FILE: customers.csv
+===========================================================================
+Rows: 42,000
+Columns: 3
+
+COLUMN DETAILS:
+customer_id | dtype=str | missing=0
+city | dtype=str | missing=0
+signup_date | dtype=str | missing=0
+
+FIRST 5 RECORDS:
+customer_id      city signup_date
+    C000000 Bengaluru  2026-04-28
+    C000001    Mumbai  2026-02-14
+    C000002    Mumbai  2026-07-30
+    C000003    Mumbai  2026-06-20
+    C000004    Mumbai  2025-09-30
+
+===========================================================================
+FILE: stores.csv
+===========================================================================
+Rows: 28
+Columns: 3
+
+COLUMN DETAILS:
+store_id | dtype=str | missing=0
+city | dtype=str | missing=0
+night_enabled | dtype=bool | missing=0
+
+FIRST 5 RECORDS:
+store_id      city  night_enabled
+  SBEN00 Bengaluru           True
+  SBEN01 Bengaluru           True
+  SBEN02 Bengaluru           True
+  SBEN03 Bengaluru           True
+  SBEN04 Bengaluru          False
+
+===========================================================================
+FILE: riders.csv
+===========================================================================
+Rows: 240
+Columns: 2
+
+COLUMN DETAILS:
+rider_id | dtype=str | missing=0
+city | dtype=str | missing=0
+
+FIRST 5 RECORDS:
+rider_id      city
+ RBEN000 Bengaluru
+ RBEN001 Bengaluru
+ RBEN002 Bengaluru
+ RBEN003 Bengaluru
+ RBEN004 Bengaluru
+
+===========================================================================
+FILE: experiment_assignment.csv
+===========================================================================
+Rows: 42,000
+Columns: 3
+
+COLUMN DETAILS:
+customer_id | dtype=str | missing=0
+experiment_group | dtype=str | missing=0
+assigned_at | dtype=str | missing=0
+
+FIRST 5 RECORDS:
+customer_id experiment_group assigned_at
+    C000000          control  2026-09-28
+    C000001    free_delivery  2026-09-28
+    C000002    free_delivery  2026-09-28
+    C000003    free_delivery  2026-09-28
+    C000004          control  2026-09-28
+
+===========================================================================
+FILE: cost_rider_by_hour.csv
+===========================================================================
+Rows: 24
+Columns: 2
+
+COLUMN DETAILS:
+hour | dtype=int64 | missing=0
+rider_cost_per_order | dtype=float64 | missing=0
+
+FIRST 5 RECORDS:
+ hour  rider_cost_per_order
+    0                  58.0
+    1                  58.0
+    2                  58.0
+    3                  58.0
+    4                  42.0
+
+===========================================================================
+FILE: cost_sheet.json
+===========================================================================
+{
+    "gross_margin_on_goods": 0.22,
+    "packaging_cost_per_order": 7.0,
+    "night_store_cost_per_store_per_night_inr": 2300.0,
+    "notes": "Net revenue = 22% of (GMV - discount) + delivery fee. Night store cost applies to night-enabled stores for every night (00:00-04:00 IST) since launch, spread over that store-night's orders."
+}

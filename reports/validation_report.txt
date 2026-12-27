@@ -1,0 +1,88 @@
+
+======================================================================
+1. DUPLICATE ORDER ID INVESTIGATION
+======================================================================
+Delivered rows: 319,394
+Unique delivered order IDs: 316,981
+Delivered rows belonging to repeated order IDs: 4,826
+Distinct repeated delivered order IDs: 2,413
+
+Repeated delivered order ID group summary:
+order_id  row_count  customer_count  store_count  created_at_count  gmv_count  status_count  same_customer  same_store  same_created_at  same_gmv
+O0000129          2               1            1                 2          1             1           True        True            False      True
+O0000131          2               1            1                 2          1             1           True        True            False      True
+O0000206          2               1            1                 2          1             1           True        True            False      True
+O0000438          2               1            1                 2          1             1           True        True            False      True
+O0000725          2               1            1                 2          1             1           True        True            False      True
+O0000802          2               1            1                 2          1             1           True        True            False      True
+O0000817          2               1            1                 2          1             1           True        True            False      True
+O0000887          2               1            1                 2          1             1           True        True            False      True
+O0001287          2               1            1                 2          1             1           True        True            False      True
+O0001497          2               1            1                 2          1             1           True        True            False      True
+O0001556          2               1            1                 1          1             1           True        True             True      True
+O0001690          2               1            1                 1          1             1           True        True             True      True
+O0001805          2               1            1                 1          1             1           True        True             True      True
+O0001936          2               1            1                 2          1             1           True        True            False      True
+O0001955          2               1            1                 2          1             1           True        True            False      True
+
+======================================================================
+2. REFUND LINK VALIDATION
+======================================================================
+Refund transaction rows: 10,086
+Unique refund order IDs: 10,005
+Refund IDs matching delivered IDs: 0
+Refund IDs without delivered match: 10,005
+
+Refund GMV summary:
+count    10086.000000
+mean      -337.099445
+std        220.829966
+min      -3166.670000
+25%       -432.047500
+50%       -286.390000
+75%       -180.450000
+max        -24.550000
+
+======================================================================
+3. RAW UTC TIMESTAMP INVESTIGATION
+======================================================================
+Raw timestamp rows: 340,249
+Rows explicitly marked with Z: 102,224
+Rows explicitly marked with +00:00: 0
+Rows explicitly marked as UTC (Z or +00:00): 102,224
+
+Source system counts:
+source_system
+app           238025
+legacy_pos    102224
+
+Explicit UTC markers by source system:
+source_system
+legacy_pos    102224
+
+======================================================================
+4. STATUS RECONCILIATION
+======================================================================
+Raw status counts:
+status
+DELIVERED    321328
+REFUNDED      10128
+CANCELLED      8793
+
+Cleaned status counts:
+status
+DELIVERED    319394
+REFUNDED      10086
+CANCELLED      8725
+
+Cleaned delivered night/day counts:
+hour_band
+Day      289829
+Night     29565
+
+======================================================================
+5. EXACT DUPLICATE RECONCILIATION
+======================================================================
+Exact duplicate rows in original raw file: 1,133
+Rows after exact duplicate removal and before test filtering: 339,116
+Cleaned transaction rows: 338,205

@@ -1,0 +1,272 @@
+===========================================================================
+NIGHTOWL AI - DATA QUALITY AUDIT
+===========================================================================
+Raw data is read-only. No original files are modified.
+
+
+===========================================================================
+FILE: orders.csv
+===========================================================================
+Total rows: 340,249
+Total columns: 15
+Exact duplicate rows: 1,133
+
+COLUMN NAMES AND DATA TYPES:
+order_id: str
+customer_id: str
+store_id: str
+rider_id: str
+city: str
+created_at: str
+source_system: str
+status: str
+gmv: float64
+discount: float64
+delivery_fee: float64
+promo_code: str
+promised_minutes: int64
+delivered_minutes: float64
+is_test: bool
+
+MISSING VALUES:
+promo_code: 280,899 (82.56%)
+delivered_minutes: 18,921 (5.56%)
+
+IDENTIFIER CHECK:
+order_id: 3,702 repeated values
+customer_id: 299,846 repeated values
+store_id: 340,221 repeated values
+rider_id: 340,009 repeated values
+
+CITY CHECK:
+city: 13 distinct raw values
+Possible spelling/format variations:
+gurugram: ['Gurugram', 'gurugram']
+mumbai: ['Mumbai', 'mumbai']
+bengaluru: ['Bengaluru', 'bengaluru']
+hyderabad: ['Hyderabad', 'hyderabad']
+
+TIMESTAMP CHECK:
+
+Column: created_at
+Non-null values: 340,249
+Explicit UTC markers: 102,224
+Timezone-marked values: 102,224
+Unparsed values: 0
+Sample values: ['2026-08-24T13:17:47Z', '2026-11-10 18:02:19', '2026-09-22 07:25:16']
+
+STATUS AND TYPE CHECK:
+
+status value counts:
+DELIVERED: 321,328
+REFUNDED: 10,128
+CANCELLED: 8,793
+
+POSSIBLE TEST/DUMMY RECORD CHECK:
+No test/dummy keyword matches detected.
+
+NEGATIVE NUMERIC VALUES:
+gmv: 10,128 negative values
+
+FIRST THREE SAMPLE RECORDS:
+order_id customer_id store_id rider_id      city           created_at source_system    status    gmv  discount  delivery_fee promo_code  promised_minutes  delivered_minutes  is_test
+O0070731     C035633   SGUR06  RGUR039  Gurugram 2026-08-24T13:17:47Z    legacy_pos DELIVERED 675.72       0.0          15.0        NaN                10               13.0    False
+O0281663     C000552   SMUM04  RMUM037    mumbai  2026-11-10 18:02:19           app DELIVERED 491.49       0.0          15.0        NaN                10                9.0    False
+O0129039     C001505   SBEN04  RBEN045 Bengaluru  2026-09-22 07:25:16           app DELIVERED 953.03       0.0          15.0        NaN                10               10.0    False
+
+===========================================================================
+FILE: customers.csv
+===========================================================================
+Total rows: 42,000
+Total columns: 3
+Exact duplicate rows: 0
+
+COLUMN NAMES AND DATA TYPES:
+customer_id: str
+city: str
+signup_date: str
+
+MISSING VALUES:
+No missing values found.
+
+IDENTIFIER CHECK:
+customer_id: 0 repeated values
+
+CITY CHECK:
+city: 4 distinct raw values
+No obvious formatting variations found.
+
+TIMESTAMP CHECK:
+
+Column: signup_date
+Non-null values: 42,000
+Explicit UTC markers: 0
+Timezone-marked values: 0
+Unparsed values: 0
+Sample values: ['2026-04-28', '2026-02-14', '2026-07-30']
+
+STATUS AND TYPE CHECK:
+
+POSSIBLE TEST/DUMMY RECORD CHECK:
+No test/dummy keyword matches detected.
+
+NEGATIVE NUMERIC VALUES:
+No negative numeric values found.
+
+FIRST THREE SAMPLE RECORDS:
+customer_id      city signup_date
+    C000000 Bengaluru  2026-04-28
+    C000001    Mumbai  2026-02-14
+    C000002    Mumbai  2026-07-30
+
+===========================================================================
+FILE: stores.csv
+===========================================================================
+Total rows: 28
+Total columns: 3
+Exact duplicate rows: 0
+
+COLUMN NAMES AND DATA TYPES:
+store_id: str
+city: str
+night_enabled: bool
+
+MISSING VALUES:
+No missing values found.
+
+IDENTIFIER CHECK:
+store_id: 0 repeated values
+
+CITY CHECK:
+city: 4 distinct raw values
+No obvious formatting variations found.
+
+TIMESTAMP CHECK:
+No timestamp-like columns found.
+
+STATUS AND TYPE CHECK:
+
+POSSIBLE TEST/DUMMY RECORD CHECK:
+No test/dummy keyword matches detected.
+
+NEGATIVE NUMERIC VALUES:
+No negative numeric values found.
+
+FIRST THREE SAMPLE RECORDS:
+store_id      city  night_enabled
+  SBEN00 Bengaluru           True
+  SBEN01 Bengaluru           True
+  SBEN02 Bengaluru           True
+
+===========================================================================
+FILE: riders.csv
+===========================================================================
+Total rows: 240
+Total columns: 2
+Exact duplicate rows: 0
+
+COLUMN NAMES AND DATA TYPES:
+rider_id: str
+city: str
+
+MISSING VALUES:
+No missing values found.
+
+IDENTIFIER CHECK:
+rider_id: 0 repeated values
+
+CITY CHECK:
+city: 4 distinct raw values
+No obvious formatting variations found.
+
+TIMESTAMP CHECK:
+No timestamp-like columns found.
+
+STATUS AND TYPE CHECK:
+
+POSSIBLE TEST/DUMMY RECORD CHECK:
+No test/dummy keyword matches detected.
+
+NEGATIVE NUMERIC VALUES:
+No negative numeric values found.
+
+FIRST THREE SAMPLE RECORDS:
+rider_id      city
+ RBEN000 Bengaluru
+ RBEN001 Bengaluru
+ RBEN002 Bengaluru
+
+===========================================================================
+FILE: experiment_assignment.csv
+===========================================================================
+Total rows: 42,000
+Total columns: 3
+Exact duplicate rows: 0
+
+COLUMN NAMES AND DATA TYPES:
+customer_id: str
+experiment_group: str
+assigned_at: str
+
+MISSING VALUES:
+No missing values found.
+
+IDENTIFIER CHECK:
+customer_id: 0 repeated values
+
+CITY CHECK:
+No city column found.
+
+TIMESTAMP CHECK:
+No timestamp-like columns found.
+
+STATUS AND TYPE CHECK:
+
+POSSIBLE TEST/DUMMY RECORD CHECK:
+No test/dummy keyword matches detected.
+
+NEGATIVE NUMERIC VALUES:
+No negative numeric values found.
+
+FIRST THREE SAMPLE RECORDS:
+customer_id experiment_group assigned_at
+    C000000          control  2026-09-28
+    C000001    free_delivery  2026-09-28
+    C000002    free_delivery  2026-09-28
+
+===========================================================================
+FILE: cost_rider_by_hour.csv
+===========================================================================
+Total rows: 24
+Total columns: 2
+Exact duplicate rows: 0
+
+COLUMN NAMES AND DATA TYPES:
+hour: int64
+rider_cost_per_order: float64
+
+MISSING VALUES:
+No missing values found.
+
+IDENTIFIER CHECK:
+No recognised identifier column found.
+
+CITY CHECK:
+No city column found.
+
+TIMESTAMP CHECK:
+No timestamp-like columns found.
+
+STATUS AND TYPE CHECK:
+
+POSSIBLE TEST/DUMMY RECORD CHECK:
+No test/dummy keyword matches detected.
+
+NEGATIVE NUMERIC VALUES:
+No negative numeric values found.
+
+FIRST THREE SAMPLE RECORDS:
+ hour  rider_cost_per_order
+    0                  58.0
+    1                  58.0
+    2                  58.0

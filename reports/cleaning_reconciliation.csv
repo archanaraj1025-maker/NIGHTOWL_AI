@@ -1,0 +1,10 @@
+metric,count
+Raw order rows,340249
+Exact duplicate rows removed,1133
+Test rows removed,911
+Invalid timestamp rows excluded,0
+Cleaned transaction rows,338205
+Delivered rows,319394
+Refund rows preserved,10086
+Other status rows,8725
+Repeated order ID rows preserved for review,5116

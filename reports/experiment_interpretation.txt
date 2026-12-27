@@ -1,0 +1,38 @@
+NIGHTOWL AI - M4 EXPERIMENT ANALYSIS
+============================================================
+
+EXPERIMENT GROUPS
+Free Delivery users: 21098
+Control users: 20902
+
+NIGHT ORDER RESULTS
+Observed night-order lift: 14.85%
+Night-order Welch p-value: 0.000000
+Night-order 95% CI: [0.066847, 0.126357]
+Night-order statistically significant: True
+
+CONVERSION
+Conversion difference: 0.003531
+Conversion Welch p-value: 0.377278
+Conversion statistically significant: False
+
+FINANCIAL IMPACT
+Net revenue difference per assigned user: INR -6.4467
+Contribution difference per assigned user: INR -12.7242
+Contribution Welch p-value: 0.000000
+
+RANDOMIZATION BALANCE
+City balance chi-square p-value: 0.492489
+
+BUSINESS RECOMMENDATION
+CAUTION: Free delivery increased night orders, but contribution per assigned user did not improve. Do not scale based on order lift alone.
+
+IMPORTANT NOTES
+- Zero-night-order assigned users are included.
+- Analysis uses customer-level observations.
+- Confidence intervals use customer-level bootstrap.
+- Welch and Mann-Whitney tests compare assigned groups.
+- Contribution is before fixed night store costs.
+- Shared fixed store costs are not allocated to experiment groups.
+- Statistical significance does not by itself prove profitability.
+- Results assume assignment groups were randomized as designed.

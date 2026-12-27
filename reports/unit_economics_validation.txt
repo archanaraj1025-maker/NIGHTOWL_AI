@@ -1,0 +1,17 @@
+NIGHTOWL AI - UNIT ECONOMICS VALIDATION
+================================================
+Analysis start date: 2026-09-28
+Last observed order date: 2026-11-22
+Delivered orders since launch: 173726
+Unique order IDs: 173726
+Night delivered orders: 29343
+Day delivered orders: 144383
+Night-enabled stores: 16
+Observed calendar nights: 56
+Total night-enabled store-nights: 896
+Active store-nights: 896
+Zero-order store-nights: 0
+Active store-night fixed cost: 2060800.0
+Zero-order store-night fixed cost: 0.0
+Total night store fixed cost: 2060800.0
+Total contribution after all store costs: 12981044.78

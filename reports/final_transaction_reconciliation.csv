@@ -1,0 +1,16 @@
+Metric,Value
+Raw rows,340249
+Exact duplicate rows removed,1133
+Test rows removed,911
+Invalid timestamps excluded,0
+Delivered rows before business dedup,319394
+Repeated delivered order ID groups,2413
+Repeated business rows removed,2413
+Final unique delivered orders,316981
+Refund transaction rows,10086
+Matched refund rows,10086
+Unmatched refund rows,0
+Unique refunded orders,10005
+Night delivered orders,29343
+Day delivered orders,287638
+Delivered orders since launch,173726

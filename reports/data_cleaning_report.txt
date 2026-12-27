@@ -1,0 +1,60 @@
+NIGHTOWL AI - DATA CLEANING REPORT
+=================================================================
+
+=================================================================
+NIGHTOWL AI - DATA CLEANING STARTED
+=================================================================
+Raw order rows: 340,249
+Exact duplicate rows removed: 1,133
+Rows after exact deduplication: 339,116
+Unique city names after standardization: ['Bengaluru', 'Gurugram', 'Hyderabad', 'Mumbai']
+Confirmed test rows removed: 911
+Rows after test removal: 338,205
+Invalid/unconverted timestamps: 0
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\invalid_timestamp_rows.csv | Rows: 0
+Night rows after IST conversion: 33795
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\repeated_order_id_rows_for_review.csv | Rows: 5,116
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\repeated_order_id_summary.csv | Rows: 2,558
+Rows with repeated order IDs preserved for review: 5,116
+Distinct repeated order IDs: 2,558
+Delivered rows: 319,394
+Refund transaction rows: 10,086
+Other status rows: 8,725
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\negative_gmv_rows_for_review.csv | Rows: 10,086
+Negative GMV transaction rows: 10,086
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\cleaned_all_transactions.csv | Rows: 338,205
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\cleaned_delivered_orders.csv | Rows: 319,394
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\cleaned_refunds.csv | Rows: 10,086
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\cleaned_other_status_orders.csv | Rows: 8,725
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\cleaned_customers.csv | Rows: 42,000
+customers.csv: 42,000 original rows, 0 exact duplicates removed, 42,000 remaining rows
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\cleaned_stores.csv | Rows: 28
+stores.csv: 28 original rows, 0 exact duplicates removed, 28 remaining rows
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\cleaned_riders.csv | Rows: 240
+riders.csv: 240 original rows, 0 exact duplicates removed, 240 remaining rows
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\cleaned_experiment_assignment.csv | Rows: 42,000
+experiment_assignment.csv: 42,000 original rows, 0 exact duplicates removed, 42,000 remaining rows
+Saved: C:\Users\Archana\Desktop\NIGHTOWL_AI\data\processed\cleaning_reconciliation_processed.csv | Rows: 9
+
+=================================================================
+FINAL RECONCILIATION
+=================================================================
+                                     metric  count
+                             Raw order rows 340249
+               Exact duplicate rows removed   1133
+                          Test rows removed    911
+            Invalid timestamp rows excluded      0
+                   Cleaned transaction rows 338205
+                             Delivered rows 319394
+                      Refund rows preserved  10086
+                          Other status rows   8725
+Repeated order ID rows preserved for review   5116
+
+IMPORTANT NOTES:
+- Only exact duplicate rows were automatically removed.
+- Repeated order IDs were preserved for review.
+- Test rows were excluded using is_test.
+- Refund rows were retained separately.
+- Timestamps were converted to IST using source-system rules.
+- Invalid timestamps were excluded from the analytical dataset and saved separately.
+- Original raw data was not modified.
